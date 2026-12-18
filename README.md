@@ -1,33 +1,41 @@
-# Nico Neuhauß
+<div align="center">
+  <img src="./assets/systems-lab.svg" width="100%" alt="Nico Neuhauß · Systems Lab. A signal moves through a network of connected engineering nodes." />
+</div>
 
-**Engineering intelligent systems**
+## Hi, I’m Nico 👋
 
-M.Sc. Systems Engineering student with a background in information systems and automotive software development. I focus on turning complex technical and business problems into structured architectures, prototypes and validated solutions — connecting software, AI, robotics and cloud infrastructure.
+I’m a Systems Engineering master’s student with a background in information systems and automotive software development. I like turning messy workflows into systems you can map, build and test.
 
-## Engineering focus
+**🧭 Map the problem** · **🛠️ Build a prototype** · **🔎 Check what actually works**
 
-| Domain | Methods and technologies |
+## Inside the lab
+
+| Project | What I explored |
 | :--- | :--- |
-| Systems engineering | Requirements engineering, MBSE, SysML, BPMN, system architecture |
-| AI agents | Multi-agent workflows, orchestration, evaluation, human oversight |
-| Software engineering | Java, Kotlin, Python, TypeScript, Spring Boot, React, FastAPI |
-| Robotics & simulation | Digital twins, Raspberry Pi, ESP32, NVIDIA Isaac Sim |
-| Cloud & infrastructure | AWS, Linux, Docker, Kubernetes, CI/CD |
+| **☕ BeanDroid** · Master’s team project | A robotic coffee assistant and its digital twin. A four-person student team worked with BSH on the prototype. |
+| **🧩 Multi-Agent AI Workflows** · Independent experiments | How different agent roles, orchestration and human review affect the quality of the result. |
+| **🛰️ Isaac Sim on AWS** · Independent experiment | Running NVIDIA Isaac Sim on an AWS GPU instance and working with it remotely. |
 
-## Selected engineering work
+<details>
+<summary><b>📂 More projects and cases</b></summary>
 
-| Project | Focus |
-| :--- | :--- |
-| **BeanDroid** | Academic robotic coffee assistant and digital twin prototype; embedded control and software integration |
-| **SME Process Digitalisation** | Ongoing master's research: stakeholder needs, requirements, process modelling and digital solution design |
-| **Embedded Automotive Cockpit** | Academic team prototype using Raspberry Pi and gRPC to explore cyber-physical system integration |
-| **Smart Door System** | Academic MBSE case study: requirements, use cases and logical system architecture in SysML |
-| **Multi-Agent AI Workflows** | Independent experiments with agent roles, orchestration and comparative evaluation |
-| **GPU-Accelerated Robotics Simulation** | Experimental NVIDIA Isaac Sim environment on AWS GPU infrastructure |
-| **Serverless Automotive Application** | Professional experience in AWS cloud engineering and identity integration |
+- **SME Process Digitalisation** · Master’s research on how a small catering business moves from customer enquiry to kitchen handoff.
+- **Embedded Automotive Cockpit** · Academic team prototype using Raspberry Pi and gRPC.
+- **Smart Door System** · Academic MBSE case study in SysML.
+- **Serverless Automotive Application** · Professional work involving AWS and identity integration.
 
-Project descriptions distinguish academic work, independent experiments and professional experience. Source code is not publicly available for every project; case studies and verified repository links will be added as they become available.
+Not all project source code is public.
 
-## Connect
+</details>
 
-[LinkedIn — experience and engineering case studies](https://www.linkedin.com/in/nico-neuhau%C3%9F-457522b7/)
+<details>
+<summary><b>🧰 Open the toolbox</b></summary>
+
+- **Systems:** Requirements engineering, system architecture, SysML, BPMN
+- **Software:** Kotlin, Java, Python, TypeScript, React, Spring Boot
+- **Infrastructure:** AWS, Linux, Docker, Kubernetes, CI/CD
+- **Simulation and AI:** NVIDIA Isaac Sim, agent orchestration and evaluation
+
+</details>
+
+[**LinkedIn ↗**](https://www.linkedin.com/in/nico-neuhau%C3%9F-457522b7/) · Experience and engineering projects

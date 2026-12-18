@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Nico Neuhauß — Systems Lab</title>
+  <desc id="description">Systems Engineering and software. A connected blueprint links requirements, architecture, prototypes, and evidence.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#081225"/>
+      <stop offset=".64" stop-color="#101f37"/>
+      <stop offset="1" stop-color="#0b182a"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#90b1d0" stroke-opacity=".09"/>
+    </pattern>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="0" cy="0" r="1.25" fill="#87b9d1" opacity=".27"/>
+    </pattern>
+    <linearGradient id="edge" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#71f1dc" stop-opacity=".5"/>
+      <stop offset=".55" stop-color="#6587a7" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#6587a7" stop-opacity=".45"/>
+    </linearGradient>
+    <linearGradient id="bar" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#84f3df"/>
+      <stop offset="1" stop-color="#70a8ee"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 1L5 3 1 5" fill="none" stroke="#83e9d8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="358" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .signal-pulse { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal-pulse { animation: signal 3.6s ease-out 1 both; transform-box: fill-box; transform-origin: center; }
+      @keyframes signal {
+        0%, 12%, 100% { opacity: 0; transform: scale(1); }
+        27% { opacity: .53; transform: scale(1.12); }
+        73% { opacity: 0; transform: scale(2.6); }
+      }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="url(#background)"/>
+    <rect x="600" width="600" height="360" fill="url(#grid)"/>
+    <rect x="600" width="600" height="360" fill="url(#dots)"/>
+    <path d="M596 40V320" stroke="#354d69"/>
+    <path d="M60 316H544" stroke="#354d69"/>
+    <path d="M67 59H114" stroke="url(#bar)" stroke-width="3" stroke-linecap="round"/>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+      <text x="129" y="65" fill="#88f4df" font-size="16" font-weight="700" letter-spacing="3.1">SYSTEMS LAB</text>
+      <text x="67" y="298" fill="#9bb3cb" font-size="13" letter-spacing="1.35">SOFTWARE  /  AI AGENTS  /  CLOUD</text>
+      <text x="644" y="62" fill="#abc0d5" font-size="12" font-weight="600" letter-spacing="1.6">WORKFLOW MAP</text>
+      <text x="1133" y="62" text-anchor="end" fill="#abc0d5" font-size="12" letter-spacing="1.6">01—04</text>
+    </g>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <text x="62" y="156" fill="#f3f8ff" font-size="69" font-weight="750" letter-spacing="-2.5">Nico Neuhauß</text>
+      <text x="67" y="204" fill="#c4d6e8" font-size="27" font-weight="530">Systems Engineering &amp; Software</text>
+      <text x="68" y="247" fill="#a9bfd5" font-size="18">Turning real workflows into testable prototypes.</text>
+    </g>
+    <g fill="none" stroke="#83e9d8" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M852 123H914"/>
+      <path d="M1026 157V208"/>
+      <path d="M925 255H863"/>
+    </g>
+    <path d="M643 254H621V123H633" fill="none" stroke="#78b8cf" stroke-width="1.5" stroke-dasharray="3 5" marker-end="url(#arrow)"/>
+    <circle cx="889" cy="123" r="10" class="signal-pulse" fill="none" stroke="#90ffec" stroke-width="1.5"/>
+    <circle cx="889" cy="123" r="4" fill="#a1ffed"/>
+    <circle cx="1026" cy="183" r="3" fill="#a1ffed"/>
+    <circle cx="889" cy="255" r="3" fill="#a1ffed"/>
+    <g fill="#13243c" stroke="#45617b" stroke-width="1.5">
+      <rect x="644" y="89" width="208" height="68" rx="10"/>
+      <rect x="925" y="89" width="208" height="68" rx="10"/>
+      <rect x="925" y="221" width="208" height="68" rx="10"/>
+      <rect x="644" y="221" width="208" height="68" rx="10"/>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#86f1dc" font-size="12" letter-spacing="1.15">
+      <text x="662" y="113">01 / DEFINE</text>
+      <text x="943" y="113">02 / DESIGN</text>
+      <text x="943" y="245">03 / BUILD</text>
+      <text x="662" y="245">04 / VERIFY</text>
+    </g>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#f3f8ff" font-size="20" font-weight="680">
+      <text x="662" y="139">Requirements</text>
+      <text x="943" y="139">Architecture</text>
+      <text x="943" y="271">Prototype</text>
+      <text x="662" y="271">Evidence</text>
+    </g>
+    <path d="M644 316H1133" stroke="#354d69"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="20" fill="none" stroke="url(#edge)" stroke-width="2"/>
+</svg>
